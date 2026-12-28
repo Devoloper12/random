@@ -1,0 +1,2 @@
+pip install https://github.com/Devoloper12/chatbot/archive/refs/heads/main.zip
+python -m chatbot
